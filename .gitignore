@@ -1,0 +1,25 @@
+# =========================
+# PlatformIO & ESP-IDF
+# =========================
+.pio/
+.vscode/
+managed_components/
+dependencies.lock
+build/
+*.bin
+*.elf
+*.map
+
+# =========================
+# STM32CubeIDE
+# =========================
+Debug/
+Release/
+.metadata/
+*.launch
+
+# =========================
+# ОС та редактори
+# =========================
+.DS_Store
+Thumbs.db
